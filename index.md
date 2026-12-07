@@ -9,7 +9,21 @@ portrait: /assets/portrait.webp
 
 Engineering leadership that puts AI to work.
 
-- [Blog](/blog/)
-- [LinkedIn](https://www.linkedin.com/in/kkugot/)
-- [GitHub](https://github.com/kkugot)
-- [Book a meeting](https://cal.com/kkugot)
+<ul role="list">
+  <li><a href="/blog/">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#book-open"></use></svg>
+    Blog
+  </a></li>
+  <li><a href="https://www.linkedin.com/in/kkugot/">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#network"></use></svg>
+    LinkedIn
+  </a></li>
+  <li><a href="https://github.com/kkugot">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#code-xml"></use></svg>
+    GitHub
+  </a></li>
+  <li><a href="https://cal.com/kkugot">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#calendar-days"></use></svg>
+    Book a meeting
+  </a></li>
+</ul>
