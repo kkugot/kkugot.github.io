@@ -1,4 +1,5 @@
 lang: en
 exclude:
   - README.md
+  - tests
 permalink: /blog/:title/
