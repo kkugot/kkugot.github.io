@@ -3,10 +3,33 @@ layout: default
 title: My projects · Kostiantyn Kugot
 permalink: /projects/
 ---
-<section class="blog-post">
+<section class="projects-page">
   <nav aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">← Kostiantyn Kugot</a></nav>
   <h1>My projects</h1>
-  <h2>OF Calendar Sync</h2>
-  <p>A Mac app that turns planned OmniFocus tasks into time blocks in Apple Calendar.</p>
-  <p><a href="https://ofcal.app/">ofcal.app</a></p>
+  <div class="project-list">
+    <article class="project">
+      <img src="{{ '/of-calendar-sync/assets/demos/01-plan-tasks-v27.jpg' | relative_url }}" width="960" height="540" alt="OmniFocus tasks next to their scheduled Apple Calendar events" loading="lazy">
+      <div>
+        <h2>OF Calendar Sync</h2>
+        <p>A Mac app that turns planned OmniFocus tasks into time blocks in Apple Calendar.</p>
+        <a href="https://ofcal.app/">Visit ofcal.app ↗</a>
+      </div>
+    </article>
+    <article class="project">
+      <img src="{{ '/assets/images/projects/blended-addressbar.png' | relative_url }}" width="600" height="400" alt="Zen Browser address bars matching different website colors" loading="lazy">
+      <div>
+        <h2>Blended Addressbar</h2>
+        <p>A Zen Browser mod with a configurable frame and an address bar that matches the active page in dual-toolbar layouts.</p>
+        <a href="https://github.com/kkugot/blended-addressbar">View on GitHub ↗</a>
+      </div>
+    </article>
+    <article class="project">
+      <img src="{{ '/assets/images/projects/hidden-space.png' | relative_url }}" width="900" height="600" alt="A Zen Spaces list showing a hidden Space" loading="lazy">
+      <div>
+        <h2>Hidden Space</h2>
+        <p>A Zen Browser mod that hides selected Spaces on one device while keeping them synced.</p>
+        <a href="https://github.com/kkugot/hidden-space">View on GitHub ↗</a>
+      </div>
+    </article>
+  </div>
 </section>

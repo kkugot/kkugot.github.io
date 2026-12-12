@@ -208,3 +208,55 @@ a:focus-visible {
 .blog-entry h2 {
   margin-top: 0.5rem;
 }
+
+.projects-page {
+  max-width: 56rem;
+  margin-inline: auto;
+}
+
+.projects-page h1 {
+  margin: 2rem 0;
+  font: 400 clamp(2.5rem, 2.75rem + 1.5vw, 3.5rem)/1.1 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(1.25rem, 4vw, 2.5rem);
+  align-items: center;
+  padding-block: 2rem;
+  border-top: 1px solid var(--rule);
+}
+
+.project img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #101013;
+}
+
+.project h2 {
+  margin: 0;
+  font: 400 1.75rem/1.2 Georgia, serif;
+}
+
+.project p {
+  max-width: 38ch;
+  color: var(--muted);
+}
+
+.project a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .project {
+    grid-template-columns: 1fr;
+  }
+}
