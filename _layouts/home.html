@@ -1,9 +1,23 @@
 ---
 layout: default
 ---
-<div class="intro">
-  <div class="intro-copy">
-    {{ content }}
+<!-- Service portfolio: split portrait hero, warm paper and amber, EB Garamond / Jost.
+     The project screenshot uses the picture-develops moment. -->
+<section class="hero hero--split" data-enter aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-text hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-title">Engineering leadership</h1>
+        <p class="hero__lead">{{ page.intro | escape }}</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://cal.com/kkugot">Book a meeting <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--secondary" href="{{ '/cv/' | relative_url }}">View my CV</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img class="portrait" src="{{ page.portrait | relative_url }}" width="960" height="960" alt="Portrait of Kostiantyn Kugot" fetchpriority="high" data-source="owner" data-subject="Kostiantyn Kugot">
+      </div>
+    </div>
   </div>
-  <img class="portrait" src="{{ page.portrait | relative_url }}" width="960" height="960" alt="Portrait of {{ page.title | escape }}">
-</div>
+</section>
+{{ content }}

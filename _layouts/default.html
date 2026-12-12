@@ -1,17 +1,52 @@
 <!doctype html>
-<html lang="{{ site.lang }}">
+<html lang="{{ site.lang }}"{% if page.layout == 'home' %} data-type="service" data-motion data-radius="sharp" data-buttons="tonal"{% endif %}>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ page.title | escape }}</title>
-    {% if page.description %}
-    <meta name="description" content="{{ page.description | escape }}">
-    {% endif %}
+    {% assign description = page.description | default: 'Engineering leadership, projects, and writing by Kostiantyn Kugot.' %}
+    <meta name="description" content="{{ description | escape }}">
+    <meta name="theme-color" content="#f8f4eb">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/assets/portrait.webp' | absolute_url }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="preload" href="{{ '/assets/fonts/eb-garamond-latin-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+    {% if page.layout == 'home' %}
+    <meta name="page-type" content="service">
+    <meta name="site-kind" content="other">
+    <link rel="stylesheet" href="{{ '/assets/taste/motion/motion.css' | relative_url }}">
+    <script>document.documentElement.classList.add('m-enter'); setTimeout(() => document.documentElement.classList.add('m-enter-done'), 700);</script>
+    <script>document.documentElement.classList.add('mo-js'); setTimeout(() => document.documentElement.classList.add('mo-safe'), 2500);</script>
+    <script type="module" src="{{ '/assets/taste/motion/motion.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/assets/taste/moments/moments.js' | relative_url }}"></script>
+    {% endif %}
   </head>
   <body>
-    <main class="page">
+    <header class="site-header nav">
+      <a class="skip-link" href="#main-content">Skip to content</a>
+      <div class="wrap site-header__inner">
+        <a class="site-name nav__logo" href="{{ '/' | relative_url }}">Kostiantyn Kugot</a>
+        <nav class="site-nav nav__links" aria-label="Main">
+          <a class="nav__link" href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>My projects</a>
+          <a class="nav__link" href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+          <a class="nav__link" href="{{ '/cv/' | relative_url }}">CV</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content"{% unless page.layout == 'home' %} class="wrap page"{% endunless %} tabindex="-1">
       {{ content }}
     </main>
+    <footer class="site-footer closing">
+      <div class="wrap site-footer__inner">
+        <span>Kostiantyn Kugot</span>
+        <nav aria-label="Profiles">
+          <a class="m-link" href="https://www.linkedin.com/in/kkugot/">LinkedIn</a>
+          <a class="m-link" href="https://github.com/kkugot">GitHub</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
