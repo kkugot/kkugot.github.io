@@ -9,7 +9,6 @@ portrait: /assets/portrait.webp
 
 Engineering leadership that puts AI to work.
 
-- [Blog]({{ '/blog/' | relative_url }})
 - [My projects]({{ '/projects/' | relative_url }})
 - [CV]({{ '/cv/' | relative_url }})
 - [LinkedIn](https://www.linkedin.com/in/kkugot/)
