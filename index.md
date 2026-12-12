@@ -9,8 +9,22 @@ portrait: /assets/portrait.webp
 
 Engineering leadership that puts AI to work.
 
-- [My projects]({{ '/projects/' | relative_url }})
-- [CV]({{ '/cv/' | relative_url }})
-- [LinkedIn](https://www.linkedin.com/in/kkugot/)
-- [GitHub](https://github.com/kkugot)
-- [Book a meeting](https://cal.com/kkugot)
+<div class="intro-actions">
+  <a class="intro-primary" href="https://cal.com/kkugot">Book a meeting</a>
+  <a href="{{ '/cv/' | relative_url }}">View CV</a>
+</div>
+
+<ul class="intro-links" role="list">
+  <li><a href="{{ '/projects/' | relative_url }}">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#folder"></use></svg>
+    My projects
+  </a></li>
+  <li><a href="https://www.linkedin.com/in/kkugot/">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#network"></use></svg>
+    LinkedIn
+  </a></li>
+  <li><a href="https://github.com/kkugot">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#code-xml"></use></svg>
+    GitHub
+  </a></li>
+</ul>
