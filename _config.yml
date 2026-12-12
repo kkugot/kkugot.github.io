@@ -1,5 +1,4 @@
 lang: en
-url: https://kkugot.com
 exclude:
   - README.md
 permalink: /blog/:title/
