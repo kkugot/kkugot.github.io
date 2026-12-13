@@ -15,6 +15,10 @@ Engineering leadership that puts AI to work.
 </div>
 
 <ul class="intro-links" role="list">
+  <li><a href="{{ '/blog/' | relative_url }}">
+    <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#book-open"></use></svg>
+    Blog
+  </a></li>
   <li><a href="{{ '/projects/' | relative_url }}">
     <svg aria-hidden="true" focusable="false"><use href="{{ '/assets/link-icons.svg' | relative_url }}#folder"></use></svg>
     My projects

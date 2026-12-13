@@ -165,8 +165,13 @@ a:focus-visible {
   margin-block: 2.5rem;
 }
 
-.blog-post time {
-  color: var(--muted);
+.blog-post time,
+.blog-post > nav a {
+  color: var(--accent);
+}
+
+.blog-post a {
+  text-decoration-color: var(--accent);
 }
 
 .blog-post img {
@@ -174,6 +179,26 @@ a:focus-visible {
   max-width: 100%;
   height: auto;
   margin-block: 2rem;
+}
+
+/* Frame the monochrome drawings, including the signatures inside each image. */
+.blog-post :is(p, figure):has(> img[src*="/job-search-"]) {
+  margin: 2rem 0;
+  padding: clamp(0.5rem, 2vw, 0.875rem);
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-color: color-mix(in srgb, var(--accent) 25%, var(--rule));
+  border-radius: 0.875rem;
+  background: var(--paper);
+  box-shadow: 0 0.35rem 1rem #0003;
+}
+
+/* These drawings use white paper; blend the inverted paper into the dark page. */
+.blog-post img[src*="/job-search-"] {
+  width: 100%;
+  margin: 0;
+  filter: invert(1);
+  mix-blend-mode: screen;
 }
 
 .blog-post pre {
