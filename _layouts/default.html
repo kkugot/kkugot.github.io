@@ -7,6 +7,18 @@
     {% if page.description %}
     <meta name="description" content="{{ page.description | escape }}">
     {% endif %}
+    {% if page.social_image %}
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+    <meta property="og:site_name" content="Kkugot">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ page.description | escape }}">
+    <meta property="og:image" content="{{ page.social_image | absolute_url | escape }}">
+    <meta property="og:image:width" content="{{ page.social_image_width }}">
+    <meta property="og:image:height" content="{{ page.social_image_height }}">
+    <meta property="og:image:alt" content="{{ page.social_image_alt | escape }}">
+    <meta name="twitter:card" content="summary">
+    {% endif %}
     <script defer src="{{ '/assets/analytics.js' | relative_url }}"></script>
     <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   </head>

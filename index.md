@@ -3,6 +3,10 @@ layout: home
 title: Kostiantyn Kugot
 description: Engineering leadership that puts AI to work.
 portrait: /assets/portrait.webp
+social_image: /assets/portrait-social.jpg
+social_image_width: 960
+social_image_height: 960
+social_image_alt: Portrait of Kostiantyn Kugot
 ---
 
 # Kostiantyn Kugot
