@@ -30,7 +30,7 @@ I had recently changed my App Store country to the Czech Republic while keeping 
 
 That sequence suggests a possible connection. It doesn't prove that the difference between the phone number and the account country caused the failure. Something else could have changed. I've shared the outcome with Apple Developer Support and asked them to investigate.
 
-The part I can be certain about is the experience: the error didn't tell me what to check, and I found a possible way forward by chance.
+> The part I can be certain about is the experience: the error didn't tell me what to check, and I found a possible way forward by chance.
 
 ## The users a failure can hide
 
@@ -57,7 +57,9 @@ Those questions can lead to different decisions. Support might be able to help o
 
 [Intercom's RICE framework](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers) offers another way to compare potential projects. It combines estimated reach, impact per person, confidence, and effort. That can make assumptions visible when a team has several worthwhile improvements competing for time.
 
-The score is only as useful as the estimates behind it. If we don't know how many people encountered an error, I wouldn't treat that unknown as zero. I would record what we know, mark confidence as low, and decide whether a small investigation is worth doing before estimating a larger fix. I would also keep the user's ability to complete the task visible in the discussion, even if a low reach estimate pulls the score down. Intercom notes that teams can have good reasons to work on a lower-scoring project first; the score helps make that choice explicit.
+> The score is only as useful as the estimates behind it.
+
+If we don't know how many people encountered an error, I wouldn't treat that unknown as zero. I would record what we know, mark confidence as low, and decide whether a small investigation is worth doing before estimating a larger fix. I would also keep the user's ability to complete the task visible in the discussion, even if a low reach estimate pulls the score down. Intercom notes that teams can have good reasons to work on a lower-scoring project first; the score helps make that choice explicit.
 
 ## How I would investigate the error
 
