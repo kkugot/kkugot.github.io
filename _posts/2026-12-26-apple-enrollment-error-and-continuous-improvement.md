@@ -116,3 +116,5 @@ I managed to enroll, and I haven't published the app yet. Registration is no lon
 The experience reminded me that continuous improvement includes the moments when a user cannot complete the task. A clear next step and a support path won't eliminate every failure, but they can keep an error from becoming a dead end.
 
 I've asked Apple to investigate this case. I hope the answer helps the team make enrollment easier for the next developer who encounters the same problem.
+
+[Join the discussion on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542617143134216193/).
