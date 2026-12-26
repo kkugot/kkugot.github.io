@@ -3,6 +3,7 @@ layout: post
 title: "From Twelve Years at One Company to a Pre-Offer in 5 Weeks: Building an AI-Assisted Job Search"
 description: "An engineering leader shares how he built an AI-assisted job search, analyzed interviews, and reached a pre-offer in five weeks."
 date: "2026-12-13"
+thumbnail: "/assets/images/job-search-thumbnail.webp"
 tags: [job-search, ai-engineering, engineering-management, interview-preparation, career]
 ---
 

@@ -7,10 +7,15 @@ permalink: /blog/
   <nav aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">← Kostiantyn Kugot</a></nav>
   <h1>Blog</h1>
   {% for post in site.posts %}
+  {% assign thumbnail = post.thumbnail | default: '/assets/portrait-social.jpg' %}
   <article class="blog-entry">
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %B %Y" }}</time>
-    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-    {{ post.excerpt }}
+    <a class="blog-entry__link" href="{{ post.url | relative_url }}">
+      <img class="blog-entry__thumbnail" src="{{ thumbnail | relative_url }}" alt="" width="400" height="225" decoding="async">
+      <div class="blog-entry__content">
+        <h2>{{ post.title | escape }}</h2>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %B %Y" }}</time>
+      </div>
+    </a>
   </article>
   {% else %}
   <p>The first post is on its way.</p>

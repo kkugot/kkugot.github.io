@@ -3,6 +3,7 @@ layout: post
 title: "When an Error Blocks the User: Learning From Apple Developer Enrollment"
 description: "A failed Apple Developer Program enrollment led me to think about error recovery, support, and continuous product improvement."
 date: "2026-12-26"
+thumbnail: "/assets/images/apple-enrollment-thumbnail.webp"
 tags: [product-development, user-experience, engineering-management, continuous-improvement]
 ---
 
