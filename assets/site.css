@@ -235,7 +235,7 @@ a:focus-visible {
 
 .blog-entry__link {
   display: grid;
-  grid-template-columns: clamp(5.25rem, 24vw, 8.5rem) minmax(0, 1fr);
+  grid-template-columns: clamp(6.25rem, 27vw, 10.5rem) minmax(0, 1fr);
   align-items: center;
   gap: clamp(1rem, 3vw, 1.5rem);
   text-decoration: none;
